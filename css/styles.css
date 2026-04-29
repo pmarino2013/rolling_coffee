@@ -1,0 +1,66 @@
+#carouselcoffee {
+  height: 100vh;
+  .carousel-inner,
+  .carousel-item {
+    height: 100%;
+    img {
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+    }
+  }
+}
+.ancla {
+  padding-top: 30px;
+  scroll-margin-top: 56px;
+}
+.carousel-inner {
+  position: relative;
+}
+.overlay {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.632);
+  z-index: 1;
+  h1 {
+    font-size: 30px;
+  }
+  p {
+    font-size: 20px;
+  }
+}
+
+.active {
+  font-weight: bold;
+}
+
+@media (min-width: 768px) {
+  .overlay {
+    h1 {
+      font-size: 50px;
+    }
+    p {
+      font-size: 35px;
+    }
+  }
+  textarea {
+    height: 200px;
+  }
+}
+@media (min-width: 1024px) {
+  .overlay {
+    padding: 0px 50px;
+    h1 {
+      font-size: 70px;
+    }
+    p {
+      font-size: 45px;
+    }
+  }
+  textarea {
+    height: 200px;
+  }
+}
