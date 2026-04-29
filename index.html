@@ -424,7 +424,7 @@
                 ></button>
               </div>
               <div class="modal-body">
-                <form id="login">
+                <form id="login" class="needs-validation" novalidate>
                   <div class="mb-3">
                     <label for="email" class="form-label fw-bold">Correo</label>
                     <input
@@ -432,8 +432,12 @@
                       name="correo"
                       class="form-control"
                       id="email"
+                      required
                       placeholder="name@example.com"
                     />
+                    <div class="invalid-feedback">
+                      Debe ingresar un correo válido
+                    </div>
                   </div>
                   <div class="mb-3">
                     <label for="password" class="form-label fw-bold"
@@ -445,11 +449,19 @@
                       class="form-control"
                       id="password"
                       placeholder="*********"
+                      minlength="8"
+                      required
                     />
+                    <div class="invalid-feedback">
+                      La contraseña es obligatoria y debe tener mínimo 8
+                      caracteres.
+                    </div>
                   </div>
                 </form>
               </div>
               <div class="modal-footer">
+                <input type="reset" form="login" class="btn btn-secondary" />
+
                 <button type="submit" form="login" class="btn btn-primary">
                   <i class="bi bi-box-arrow-in-left"></i> Iniciar
                 </button>
